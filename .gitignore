@@ -1,0 +1,8 @@
+.build/
+WeChatCapture.app/
+captures/
+WeChatCaptures/
+聊天记录.txt
+*.pem
+*.p12
+.DS_Store
